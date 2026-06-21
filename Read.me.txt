@@ -1,0 +1,189 @@
+# 🩺 Disease Prediction from Medical Data
+
+## 📌 Project Overview
+This project is a Machine Learning model that predicts the likelihood of a person having diabetes based on medical data. It was completed as part of the CodeAlpha internship program.
+
+---
+
+## 🎯 Objective
+To build a predictive model that analyzes patient health data and determines whether they are at risk of diabetes.
+
+---
+
+## 📊 Dataset
+The dataset used is the Pima Indians Diabetes Dataset, which includes medical features such as
+- Glucose level  
+- Blood pressure  
+- BMI  
+- Age  
+- Insulin levels  
+- Skin thickness  
+
+---
+
+## 🤖 Machine Learning Model
+- Logistic Regression (Classification Algorithm)
+
+The model was trained using labeled medical data and tested on unseen data to evaluate performance.
+
+---
+
+## 📈 Results
+The model successfully predicts disease risk with good accuracy based on the input medical features.
+
+Evaluation metrics used
+- Accuracy Score
+- TrainTest Split validation
+
+---
+# 🩺 Disease Prediction from Medical Data
+
+## 📌 Project Overview
+This project is a Machine Learning model that predicts the likelihood of a person having diabetes based on medical data. It was completed as part of the CodeAlpha internship program.
+
+---
+
+## 🎯 Objective
+To build a predictive model that analyzes patient health data and determines whether they are at risk of diabetes.
+
+---
+
+## 📊 Dataset
+The dataset used is the Pima Indians Diabetes Dataset, which includes medical features such as
+- Glucose level  
+- Blood pressure  
+- BMI  
+- Age  
+- Insulin levels  
+- Skin thickness  
+
+---
+
+## 🤖 Machine Learning Model
+- Logistic Regression (Classification Algorithm)
+
+The model was trained using labeled medical data and tested on unseen data to evaluate performance.
+
+---
+
+## 📈 Results
+The model successfully predicts disease risk with good accuracy based on the input medical features.
+
+Evaluation metrics used
+- Accuracy Score
+- TrainTest Split validation
+
+---
+
+## 🛠️ Tools & Libraries Used
+- Python  
+- Pandas  
+- Scikit-learn  
+
+---
+
+## 🚀 How to Run the Project
+1. Install required libraries
+## 🛠️ Tools & Libraries Used
+- Python  
+- Pandas  
+- Scikit-learn  
+
+---
+
+## 🚀 How to Run the Project
+1. Install required libraries# 🩺 Disease Prediction from Medical Data
+
+## 📌 Project Overview
+This project is a Machine Learning model that predicts the likelihood of a person having diabetes based on medical data. It was completed as part of the CodeAlpha internship program.
+
+---
+
+## 🎯 Objective
+To build a predictive model that analyzes patient health data and determines whether they are at risk of diabetes.
+
+---
+
+## 📊 Dataset
+The dataset used is the Pima Indians Diabetes Dataset, which includes medical features such as
+- Glucose level  
+- Blood pressure  
+- BMI  
+- Age  
+- Insulin levels  
+- Skin thickness  
+
+---
+
+## 🤖 Machine Learning Model
+- Logistic Regression (Classification Algorithm)
+
+The model was trained using labeled medical data and tested on unseen data to evaluate performance.
+
+---
+
+## 📈 Results
+The model successfully predicts disease risk with good accuracy based on the input medical features.
+
+Evaluation metrics used
+- Accuracy Score
+- TrainTest Split validation
+
+---
+
+## 🛠️ Tools & Libraries Used
+- Python  
+- Pandas  
+- Scikit-learn  
+
+---
+
+## 🚀 How to Run the Project
+1. Install required libraries# 🩺 Disease Prediction from Medical Data
+
+## 📌 Project Overview
+This project is a Machine Learning model that predicts the likelihood of a person having diabetes based on medical data. It was completed as part of the CodeAlpha internship program.
+
+---
+
+## 🎯 Objective
+To build a predictive model that analyzes patient health data and determines whether they are at risk of diabetes.
+
+---
+
+## 📊 Dataset
+The dataset used is the Pima Indians Diabetes Dataset, which includes medical features such as
+- Glucose level  
+- Blood pressure  
+- BMI  
+- Age  
+- Insulin levels  
+- Skin thickness  
+
+---
+
+## 🤖 Machine Learning Model
+- Logistic Regression (Classification Algorithm)
+
+The model was trained using labeled medical data and tested on unseen data to evaluate performance.
+
+---
+
+## 📈 Results
+The model successfully predicts disease risk with good accuracy based on the input medical features.
+
+Evaluation metrics used
+- Accuracy Score
+- TrainTest Split validation
+
+---
+
+## 🛠️ Tools & Libraries Used
+- Python  
+- Pandas  
+- Scikit-learn  
+
+---
+
+## 🚀 How to Run the Project
+1. Install required libraries
